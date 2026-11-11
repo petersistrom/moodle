@@ -1,0 +1,7 @@
+issueNumber: MDL-90521
+notes:
+  core_reportbuilder:
+    - message: >-
+        Report builder tables now use the read-only replica when available,
+        falling back to the primary database otherwise.
+      type: improved
